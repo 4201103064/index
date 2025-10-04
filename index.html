@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang='vi'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Xem trước bài học: Nghiên cứu và Đánh giá công cụ</title>
+    <script src='https://cdn.tailwindcss.com'></script>
+    <link rel='preconnect' href='https://fonts.googleapis.com'>
+    <link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
+    <link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap' rel='stylesheet'>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f9ff;
+        }
+        .lesson-card {
+            background-color: white;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            transition: transform 0.3s ease-in-out;
+        }
+        .lesson-card:hover {
+            transform: translateY(-5px);
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #3b82f6, #10b981);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .activity-title {
+            border-left: 4px solid #3b82f6;
+            padding-left: 1rem;
+        }
+        .quiz-option {
+            padding: 0.75rem 1.25rem;
+            border-radius: 0.75rem;
+            border: 2px solid #e5e7eb;
+            background-color: white;
+            font-weight: 600;
+            transition: all 0.2s;
+            cursor: pointer;
+            text-align: center;
+        }
+        .quiz-option:hover {
+            background-color: #f9fafb;
+            border-color: #60a5fa;
+        }
+        .quiz-option.correct {
+            background-color: #dcfce7; /* green-100 */
+            border-color: #22c55e; /* green-500 */
+            color: #166534; /* green-800 */
+            box-shadow: 0 0 10px rgba(34, 197, 94, 0.3);
+        }
+        .quiz-option.incorrect {
+            background-color: #fee2e2; /* red-100 */
+            border-color: #ef4444; /* red-500 */
+            color: #991b1b; /* red-800 */
+        }
+        .quiz-option:disabled {
+            cursor: not-allowed;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body class='text-gray-800'>
+
+    <div class='container mx-auto p-4 md:p-8 max-w-5xl'>
+        <!-- Header -->
+        <header class='text-center mb-10'>
+            <span class='text-base font-semibold text-blue-600'>Môn Tin học - Lớp 4 - Tuần 8</span>
+            <h1 class='text-4xl md:text-5xl font-bold mt-2 gradient-text'>Bài học: AI và Bạn bè</h1>
+            <p class='text-lg text-gray-600 mt-4'>Cùng khám phá sự khác biệt giữa câu trả lời của AI và bạn bè nhé!</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class='space-y-12'>
+
+            <!-- Lesson Objective -->
+            <div class='lesson-card p-8 text-center'>
+                <h2 class='text-2xl font-bold text-blue-700 mb-3'>🎯 Mục tiêu bài học</h2>
+                <p class='text-lg'>Sau bài học này, các em sẽ <strong>'phân biệt được sự tương tác với AI và tương tác với bạn bè trong quá trình học tập'</strong>. Chúng ta sẽ khám phá khi nào một câu trả lời chỉ cung cấp thông tin (giống AI) và khi nào nó thể hiện sự quan tâm, đồng cảm của một người bạn.</p>
+            </div>
+            
+            <!-- Tiet 7 -->
+            <section>
+                <div class='flex items-center mb-6'>
+                    <span class='bg-blue-500 text-white font-bold rounded-full px-4 py-2 mr-4'>Tiết 7</span>
+                    <h2 class='text-3xl font-bold'>Trải nghiệm: Các kiểu phản hồi khác nhau</h2>
+                </div>
+
+                <div class='space-y-8'>
+                    <!-- Scenario 1 -->
+                    <div class='lesson-card p-8'>
+                        <h3 class='activity-title text-xl font-semibold mb-6'>Tình huống 1: Trang trí lớp học cho ngày Nhà giáo Việt Nam 20/11</h3>
+                        <div class='grid md:grid-cols-2 gap-6'>
+                            <!-- AI Response -->
+                            <div class='bg-sky-50 p-6 rounded-xl border border-sky-200'>
+                                <h4 class='font-bold text-lg mb-3 flex items-center'>
+                                    <svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='mr-2 text-sky-500'><path d='m12 14 4-4'/><path d='m12 14 4-4'/><path d='M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z'/><path d='M12 14v-4'/><path d='M12 14v-4'/></svg>
+                                    Tương tác với AI: Cung cấp thông tin
+                                </h4>
+                                <ul class='list-disc list-inside space-y-2 text-gray-700'>
+                                    <li><b>Chủ đề:</b> 'Tôn sư trọng đạo'.</li>
+                                    <li><b>Ý tưởng:</b> Dùng bóng bay, hoa giấy, làm báo tường.</li>
+                                    <li><b>Các bước thực hiện:</b> Lên kế hoạch, phân công, chuẩn bị vật liệu.</li>
+                                </ul>
+                            </div>
+                            <!-- Friend Response -->
+                            <div class='bg-emerald-50 p-6 rounded-xl border border-emerald-200'>
+                                <h4 class='font-bold text-lg mb-3 flex items-center'>
+                                    <svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='mr-2 text-emerald-500'><path d='M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2'/><circle cx='9' cy='7' r='4'/><path d='M22 21v-2a4 4 0 0 0-3-3.87'/><path d='M16 3.13a4 4 0 0 1 0 7.75'/></svg>
+                                    Tương tác với Bạn bè: Chia sẻ cảm xúc
+                                </h4>
+                                <p class='text-gray-700'>'Hay là chúng mình cắt giấy màu thành hình trái tim rồi dán lên cửa sổ đi! Cậu vẽ nhé, tớ sẽ cắt. Làm chung sẽ vui hơn đó!'</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scenario 2 -->
+                    <div class='lesson-card p-8'>
+                        <h3 class='activity-title text-xl font-semibold mb-6'>Tình huống 2: Bạn của em buồn vì bị điểm kém môn Toán</h3>
+                        <div class='grid md:grid-cols-2 gap-6'>
+                             <!-- AI Response -->
+                            <div class='bg-sky-50 p-6 rounded-xl border border-sky-200'>
+                                <h4 class='font-bold text-lg mb-3 flex items-center'>
+                                    <svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='mr-2 text-sky-500'><path d='m12 14 4-4'/><path d='m12 14 4-4'/><path d='M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z'/><path d='M12 14v-4'/><path d='M12 14v-4'/></svg>
+                                    Tương tác với AI: Cung cấp thông tin
+                                </h4>
+                                 <p class='text-gray-700'>'Để cải thiện điểm Toán, bạn có thể:
+                                    <br>1. Xác định lỗ hổng kiến thức.
+                                    <br>2. Luyện tập thêm bài tập.
+                                    <br>3. Tìm sự giúp đỡ từ thầy cô.'
+                                </p>
+                            </div>
+                            <!-- Friend Response -->
+                           <div class='bg-emerald-50 p-6 rounded-xl border border-emerald-200'>
+                                <h4 class='font-bold text-lg mb-3 flex items-center'>
+                                    <svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='mr-2 text-emerald-500'><path d='M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2'/><circle cx='9' cy='7' r='4'/><path d='M22 21v-2a4 4 0 0 0-3-3.87'/><path d='M16 3.13a4 4 0 0 1 0 7.75'/></svg>
+                                    Tương tác với Bạn bè: Chia sẻ cảm xúc
+                                </h4>
+                                <p class='text-gray-700'>'Thôi đừng buồn nữa. Điểm số không quan trọng bằng việc cậu đã cố gắng. Có bài nào khó, giờ ra chơi tớ giảng lại cho. Tí nữa chúng mình đi ăn kem cho vui lên nhé!'</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Tiet 8 -->
+            <section>
+                <div class='flex items-center mb-6'>
+                    <span class='bg-green-500 text-white font-bold rounded-full px-4 py-2 mr-4'>Tiết 8</span>
+                    <h2 class='text-3xl font-bold'>Vận dụng: Nhận biết các kiểu phản hồi</h2>
+                </div>
+                
+                <div class='lesson-card p-8'>
+                    <h3 class='activity-title text-xl font-semibold mb-4'>Tổng kết</h3>
+                    <p class='mb-6'>Qua các ví dụ trên, chúng ta thấy rằng có hai kiểu phản hồi chính. Một kiểu tập trung vào cung cấp thông tin, kiến thức và giải pháp một cách logic. Kiểu còn lại tập trung vào việc chia sẻ, an ủi và thể hiện cảm xúc.</p>
+                    
+                    <!-- Interactive Quiz -->
+                    <div class='bg-gray-100 p-6 rounded-xl'>
+                        <h4 class='text-lg font-bold mb-6 text-center'>✍️ Thử tài của em: Đây là kiểu phản hồi gì?</h4>
+                        <div id='quiz' class='space-y-8'>
+                            <!-- Question 1 -->
+                            <div class='quiz-question'>
+                                <p class='font-semibold mb-4 text-center text-lg p-4 bg-white rounded-lg shadow-sm'>'Để thực hiện dự án 'Trường học xanh', chúng ta nên bắt đầu bằng việc khảo sát, sau đó lên kế hoạch chi tiết, phân chia thành các đội nhỏ (truyền thông, trồng cây, tái chế), và cuối cùng là báo cáo kết quả.'</p>
+                                <div class='options grid grid-cols-1 md:grid-cols-2 gap-4'>
+                                    <button data-answer='info' class='quiz-option'>🤖 Tương tác AI (Thông tin)</button>
+                                    <button data-answer='emotion' class='quiz-option'>🙋‍♂️ Tương tác Bạn bè (Cảm xúc)</button>
+                                </div>
+                                <p class='feedback hidden mt-3 text-sm p-2 text-center font-semibold rounded-md'></p>
+                            </div>
+                            <!-- Question 2 -->
+                            <div class='quiz-question'>
+                                <p class='font-semibold mb-4 text-center text-lg p-4 bg-white rounded-lg shadow-sm'>'Cậu làm được mà, cố lên nhé! Tớ tin ở cậu.'</p>
+                                <div class='options grid grid-cols-1 md:grid-cols-2 gap-4'>
+                                    <button data-answer='info' class='quiz-option'>🤖 Tương tác AI (Thông tin)</button>
+                                    <button data-answer='emotion' class='quiz-option'>🙋‍♂️ Tương tác Bạn bè (Cảm xúc)</button>
+                                </div>
+                                <p class='feedback hidden mt-3 text-sm p-2 text-center font-semibold rounded-md'></p>
+                            </div>
+                             <!-- Question 3 -->
+                            <div class='quiz-question'>
+                                <p class='font-semibold mb-4 text-center text-lg p-4 bg-white rounded-lg shadow-sm'>'Tóm tắt trận Bạch Đằng năm 938: Ngô Quyền đã sử dụng cọc gỗ bịt sắt cắm xuống lòng sông. Khi thủy triều lên, ông nhử quân Nam Hán vào bãi cọc. Thủy triều rút, thuyền địch bị cọc đâm thủng, tạo nên một chiến thắng lịch sử.'</p>
+                                <div class='options grid grid-cols-1 md:grid-cols-2 gap-4'>
+                                    <button data-answer='info' class='quiz-option'>🤖 Tương tác AI (Thông tin)</button>
+                                    <button data-answer='emotion' class='quiz-option'>🙋‍♂️ Tương tác Bạn bè (Cảm xúc)</button>
+                                </div>
+                                <p class='feedback hidden mt-3 text-sm p-2 text-center font-semibold rounded-md'></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Key Takeaway -->
+            <div class='lesson-card p-8 bg-gradient-to-r from-blue-500 to-green-500 text-white'>
+                 <h2 class='text-2xl font-bold mb-3 text-center'>💡 Ghi nhớ quan trọng</h2>
+                <div class='flex flex-col md:flex-row items-center justify-around text-center gap-6'>
+                    <div class='p-4 rounded-lg bg-white/20 w-full'>
+                        <p class='text-4xl mb-2'>🤖</p>
+                        <p class='font-bold text-xl'>Tương tác với AI: Thông tin & Lý trí</p>
+                        <p>Cung cấp kiến thức, sự thật và các bước giải quyết vấn đề.</p>
+                    </div>
+                    <div class='font-bold text-4xl'>&</div>
+                    <div class='p-4 rounded-lg bg-white/20 w-full'>
+                        <p class='text-4xl mb-2'>🙋‍♂️</p>
+                        <p class='font-bold text-xl'>Tương tác với Bạn bè: Cảm xúc & Đồng cảm</p>
+                        <p>Mang lại sự chia sẻ, an ủi, động viên và kết nối.</p>
+                    </div>
+                </div>
+                 
+            </div>
+
+        </main>
+        
+        <!-- Footer -->
+        <footer class='text-center text-gray-500 mt-12 py-6 border-t'>
+            <p>Chúc các em có một buổi học vui vẻ và bổ ích!</p>
+        </footer>
+    </div>
+
+    <script>
+        const quizData = [
+            {
+                correct: 'info',
+                feedback: 'Chính xác! Đây là một kế hoạch chi tiết, có cấu trúc rõ ràng, điển hình cho cách AI xử lý thông tin.'
+            },
+            {
+                correct: 'emotion',
+                feedback: 'Đúng rồi! Đây là một lời động viên, thể hiện sự tin tưởng và cảm xúc.'
+            },
+            {
+                correct: 'info',
+                feedback: 'Tuyệt vời! Câu trả lời này tóm tắt một sự kiện lịch sử với đầy đủ chi tiết, là một ví dụ về cách AI cung cấp kiến thức.'
+            }
+        ];
+
+        const quizContainer = document.getElementById('quiz');
+        const questions = quizContainer.querySelectorAll('.quiz-question');
+
+        questions.forEach((question, index) => {
+            const options = question.querySelectorAll('.quiz-option');
+            const feedbackEl = question.querySelector('.feedback');
+            
+            options.forEach(option => {
+                option.addEventListener('click', () => {
+                    const selectedAnswer = option.dataset.answer;
+                    const correctAnswer = quizData[index].correct;
+                    
+                    feedbackEl.textContent = quizData[index].feedback;
+                    feedbackEl.classList.remove('hidden');
+
+                    if (selectedAnswer === correctAnswer) {
+                        option.classList.add('correct');
+                        feedbackEl.style.color = '#166534';
+                    } else {
+                        option.classList.add('incorrect');
+                        const correctButton = question.querySelector(`[data-answer='${correctAnswer}']`);
+                        if(correctButton) {
+                           correctButton.classList.add('correct');
+                        }
+                    }
+
+                    options.forEach(btn => btn.disabled = true);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
